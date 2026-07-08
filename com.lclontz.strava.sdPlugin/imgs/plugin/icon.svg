@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+	<rect width="256" height="256" rx="48" fill="#fc4c02"/>
+	<!-- Strava-style twin chevrons -->
+	<path d="M118 40 70 138h30l18-38 18 38h30L118 40z" fill="#fff"/>
+	<path d="M166 138l-20 42-20-42h-24l44 88 44-88h-24z" fill="#ffd9c7"/>
+	<rect x="52" y="196" width="60" height="12" rx="6" fill="#fff" opacity="0.55"/>
+	<rect x="52" y="176" width="96" height="12" rx="6" fill="#fff" opacity="0.35"/>
+</svg>

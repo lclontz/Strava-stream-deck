@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>Strava Stats</title>
+	<link rel="stylesheet" href="pi.css" />
+</head>
+<body>
+	<div class="sdpi-wrapper">
+		<div class="heading">Key options</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Sport</div>
+			<select class="sdpi-item-value" id="sport">
+				<option value="run">Run</option>
+				<option value="ride">Ride</option>
+			</select>
+		</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Units</div>
+			<select class="sdpi-item-value" id="units">
+				<option value="mi">Miles</option>
+				<option value="km">Kilometers</option>
+			</select>
+		</div>
+
+		<div class="sdpi-item" id="weekStartRow" hidden>
+			<div class="sdpi-item-label">Week starts</div>
+			<select class="sdpi-item-value" id="weekStart">
+				<option value="monday">Monday</option>
+				<option value="sunday">Sunday</option>
+			</select>
+		</div>
+
+		<div class="heading">Strava account</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Status</div>
+			<div class="sdpi-item-value status" id="status">Checking…</div>
+		</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Client ID</div>
+			<input class="sdpi-item-value" id="clientId" type="text" placeholder="e.g. 123456" />
+		</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label">Client Secret</div>
+			<input class="sdpi-item-value" id="clientSecret" type="password" placeholder="from strava.com/settings/api" />
+		</div>
+
+		<div class="sdpi-item">
+			<div class="sdpi-item-label"></div>
+			<button class="sdpi-item-value" id="connect">Connect to Strava…</button>
+		</div>
+
+		<div class="sdpi-item" id="disconnectRow" hidden>
+			<div class="sdpi-item-label"></div>
+			<button class="sdpi-item-value" id="disconnect">Disconnect</button>
+		</div>
+
+		<div class="hint">
+			One-time setup: create a (free) API application at
+			<a href="#" id="apiLink">strava.com/settings/api</a> and set its
+			<b>Authorization Callback Domain</b> to <code>localhost</code>. Paste the
+			Client ID and Client Secret above, then click Connect — your browser will
+			open so you can approve access. Credentials are shared by all Strava keys.
+		</div>
+	</div>
+	<script src="pi.js"></script>
+</body>
+</html>

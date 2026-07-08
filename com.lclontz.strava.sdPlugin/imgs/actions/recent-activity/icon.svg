@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+	<!-- shoe -->
+	<path d="M2 13c3 0 4.5-3 6-3 1 0 1.5 1.2 3 1.7 2.2.8 6 .8 7 2.3.5.8-.2 2-1.5 2H3.5C2.5 16 2 15 2 13z" fill="#dfdfdf"/>
+	<path d="M9 11.5l1-1M11 12.5l1-1" stroke="#2d2d2d" stroke-width="0.9" stroke-linecap="round"/>
+</svg>

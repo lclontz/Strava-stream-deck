@@ -1,0 +1,70 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"Name": "Strava Stats",
+	"Version": "1.0.0.0",
+	"Author": "lclontz",
+	"Description": "Show your Strava stats on Stream Deck keys: most recent run, weekly distance, last-run details, and YTD/all-time totals.",
+	"URL": "https://github.com/lclontz/Strava-stream-deck",
+	"Icon": "imgs/plugin/icon",
+	"Category": "Strava",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"SDKVersion": 2,
+	"Software": {
+		"MinimumVersion": "6.5"
+	},
+	"OS": [
+		{ "Platform": "mac", "MinimumVersion": "12" },
+		{ "Platform": "windows", "MinimumVersion": "10" }
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "disabled"
+	},
+	"Actions": [
+		{
+			"Name": "Recent Activity",
+			"UUID": "com.lclontz.strava.recent-activity",
+			"Icon": "imgs/actions/recent-activity/icon",
+			"Tooltip": "Distance of your most recent run or ride.",
+			"PropertyInspectorPath": "ui/pi.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{ "Image": "imgs/actions/key", "TitleAlignment": "middle" }
+			]
+		},
+		{
+			"Name": "Weekly Distance",
+			"UUID": "com.lclontz.strava.weekly-distance",
+			"Icon": "imgs/actions/weekly-distance/icon",
+			"Tooltip": "Total distance for the current week.",
+			"PropertyInspectorPath": "ui/pi.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{ "Image": "imgs/actions/key", "TitleAlignment": "middle" }
+			]
+		},
+		{
+			"Name": "Activity Details",
+			"UUID": "com.lclontz.strava.activity-details",
+			"Icon": "imgs/actions/activity-details/icon",
+			"Tooltip": "Latest activity details — press to cycle distance, pace, time, and elevation.",
+			"PropertyInspectorPath": "ui/pi.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{ "Image": "imgs/actions/key", "TitleAlignment": "middle" }
+			]
+		},
+		{
+			"Name": "Totals",
+			"UUID": "com.lclontz.strava.totals",
+			"Icon": "imgs/actions/totals/icon",
+			"Tooltip": "YTD, all-time, and last-4-weeks totals — press to cycle.",
+			"PropertyInspectorPath": "ui/pi.html",
+			"Controllers": ["Keypad"],
+			"States": [
+				{ "Image": "imgs/actions/key", "TitleAlignment": "middle" }
+			]
+		}
+	]
+}
